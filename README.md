@@ -169,9 +169,13 @@ En la primera prueba de fabricación física se presentaron problemas propios de
 
 El repositorio incluye además el diseño en KiCad de un módulo breakout auxiliar en [`moduloRAM/`](moduloRAM/) basado en la memoria **SPI F-RAM `FM25V02`** (256 Kbit / 32 KB, encapsulado `SOIC-8`), con resistencias *pull-up* de `10 kΩ` (`R1`, `R2`) en `/WP` y `/HOLD`, capacitor de desacoplo (`C1`) y header vertical `J1` (`1×6`, orden `DI, CLK, GND, DO, CS, VCC`) compatible pin a pin con `SPI_RAM_CONNECTOR1`.
 
-| Esquemático (`FM25V02`) | Módulo fabricado y ensamblado |
+| Esquemático (`FM25V02`) | Diseño 2D de la PCB |
 | :---: | :---: |
-| ![Esquemático del módulo SPI RAM FM25V02](docs/images/modulo_ram_esquematico.png) | ![Módulo SPI RAM FM25V02 fabricado y ensamblado](docs/images/FOTO_MODULO_RAM.jpeg) |
+| ![Esquemático del módulo SPI RAM FM25V02](docs/images/modulo_ram_esquematico.png) | ![Layout 2D del módulo SPI RAM](docs/images/modulo_ram_layout_2d.png) |
+
+| Vista 3D del diseño | Módulo fabricado y ensamblado |
+| :---: | :---: |
+| ![Vista 3D del módulo SPI RAM](docs/images/modulo_ram_3d_iso.png) | ![Módulo SPI RAM FM25V02 fabricado y ensamblado](docs/images/FOTO_MODULO_RAM.jpeg) |
 
 ---
 
